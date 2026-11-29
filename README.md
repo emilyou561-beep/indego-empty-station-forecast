@@ -10,31 +10,31 @@ It builds on two earlier projects. In [indego-bike-share-analysis](https://githu
 
 <!-- daily:start -->
 
-### Today's forecast (Sat Nov 28, 2026)
+### Today's forecast (Sun Nov 29, 2026)
 
 Stations that had e-bikes at 4 a.m. but are most likely to **run out of e-bikes** during the morning rush (7–10 a.m.):
 
 | Station | Chance of no e-bike | Hours above 50% |
 |---|---:|---|
-| Broad & Cherry | 34% | – |
-| 48th & Spruce | 34% | – |
-| 19th & Market | 33% | – |
-| 12th & Filbert | 32% | – |
-| 4th & Arch | 30% | – |
-| Broad & Master | 29% | – |
-| 17th & Locust | 29% | – |
-| 4th & Walnut, NPS | 29% | – |
+| Chelten & Greene | 52% | 9a |
+| Free Library of Philadelphia - Central Library | 31% | – |
+| Ridge & Heritage | 31% | – |
+| 41st & Chestnut | 31% | – |
+| 21st & Winter, Franklin Institute | 30% | – |
+| 12th & Carpenter | 29% | – |
+| Broad & Chestnut | 28% | – |
+| 47th & Aspen, Lucien Blackwell | 25% | – |
 
-Full forecast: [`forecasts/2026-11-28.csv`](forecasts/2026-11-28.csv)
+Full forecast: [`forecasts/2026-11-29.csv`](forecasts/2026-11-29.csv)
 
-### Live track record (13 days scored so far)
+### Live track record (14 days scored so far)
 
 ![Live track record](figures/daily_scores.png)
 
 | Last 7 days | Top-25 hit rate | Same, stations with bikes at 4 a.m. | AUC |
 |---|---:|---:|---:|
-| No bikes | 97% | 30% | 0.88 |
-| No e-bikes | 100% | 30% | 0.88 |
+| No bikes | 97% | 26% | 0.89 |
+| No e-bikes | 100% | 34% | 0.89 |
 
 <!-- daily:end -->
 
