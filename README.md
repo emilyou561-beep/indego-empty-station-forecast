@@ -10,31 +10,31 @@ It builds on two earlier projects. In [indego-bike-share-analysis](https://githu
 
 <!-- daily:start -->
 
-### Today's forecast (Mon Dec 7, 2026)
+### Today's forecast (Tue Dec 8, 2026)
 
 Stations that had e-bikes at 4 a.m. but are most likely to **run out of e-bikes** during the morning rush (7–10 a.m.):
 
 | Station | Chance of no e-bike | Hours above 50% |
 |---|---:|---|
-| 19th & Oregon | 43% | – |
-| 23rd & Chestnut | 36% | – |
-| 8th & Mifflin, Bok Building | 32% | – |
-| 27th & Girard | 32% | – |
-| 9th & Lombard | 31% | – |
-| 6th & Master | 30% | – |
-| Broad & Shunk | 30% | – |
-| Thompson & Franklin | 29% | – |
+| 27th & Girard | 57% | 9a |
+| 48th & Woodland | 57% | 8a, 9a |
+| 4th & Lombard | 49% | – |
+| 22nd & Hamilton | 48% | – |
+| 18th & Christian | 48% | – |
+| 48th & Spruce | 47% | – |
+| Dornsife Center | 46% | – |
+| Pencoyd Bridge | 43% | – |
 
-Full forecast: [`forecasts/2026-12-07.csv`](forecasts/2026-12-07.csv)
+Full forecast: [`forecasts/2026-12-08.csv`](forecasts/2026-12-08.csv)
 
-### Live track record (20 days scored so far)
+### Live track record (21 days scored so far)
 
 ![Live track record](figures/daily_scores.png)
 
 | Last 7 days | Top-25 hit rate | Same, stations with bikes at 4 a.m. | AUC |
 |---|---:|---:|---:|
-| No bikes | 92% | 26% | 0.88 |
-| No e-bikes | 98% | 36% | 0.88 |
+| No bikes | 92% | 32% | 0.89 |
+| No e-bikes | 98% | 40% | 0.87 |
 
 <!-- daily:end -->
 
