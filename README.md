@@ -10,31 +10,31 @@ It builds on two earlier projects. In [indego-bike-share-analysis](https://githu
 
 <!-- daily:start -->
 
-### Today's forecast (Thu Dec 31, 2026)
+### Today's forecast (Fri Jan 1, 2027)
 
 Stations that had e-bikes at 4 a.m. but are most likely to **run out of e-bikes** during the morning rush (7–10 a.m.):
 
 | Station | Chance of no e-bike | Hours above 50% |
 |---|---:|---|
-| 7th & Race, Franklin Square | 42% | – |
-| 48th & Spruce | 38% | – |
-| 7th & Fitzwater | 36% | – |
-| 19th & Fairmount  | 31% | – |
-| 48th & Baltimore | 29% | – |
-| 30th & Oakford | 27% | – |
-| 30th & Reed | 25% | – |
-| 8th & Chestnut | 25% | – |
+| 48th & Baltimore | 44% | – |
+| 13th & Spruce | 32% | – |
+| 24th & Pennsylvania  | 31% | – |
+| Frankford & Columbia, Palmer Park | 30% | – |
+| 21st & Winter, Franklin Institute | 27% | – |
+| Kelly Drive Grandstand | 26% | – |
+| 51st & Regent, Kingsessing Library | 22% | – |
+| Lehigh & B, Temple Episcopal Hospital | 20% | – |
 
-Full forecast: [`forecasts/2026-12-31.csv`](forecasts/2026-12-31.csv)
+Full forecast: [`forecasts/2027-01-01.csv`](forecasts/2027-01-01.csv)
 
-### Live track record (40 days scored so far)
+### Live track record (41 days scored so far)
 
 ![Live track record](figures/daily_scores.png)
 
 | Last 7 days | Top-25 hit rate | Same, stations with bikes at 4 a.m. | AUC |
 |---|---:|---:|---:|
-| No bikes | 100% | 17% | 0.95 |
-| No e-bikes | 100% | 23% | 0.95 |
+| No bikes | 100% | 8% | 0.97 |
+| No e-bikes | 100% | 14% | 0.95 |
 
 <!-- daily:end -->
 
