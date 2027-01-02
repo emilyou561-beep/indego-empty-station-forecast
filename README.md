@@ -10,22 +10,22 @@ It builds on two earlier projects. In [indego-bike-share-analysis](https://githu
 
 <!-- daily:start -->
 
-### Today's forecast (Fri Jan 1, 2027)
+### Today's forecast (Sat Jan 2, 2027)
 
 Stations that had e-bikes at 4 a.m. but are most likely to **run out of e-bikes** during the morning rush (7–10 a.m.):
 
 | Station | Chance of no e-bike | Hours above 50% |
 |---|---:|---|
-| 48th & Baltimore | 44% | – |
-| 13th & Spruce | 32% | – |
-| 24th & Pennsylvania  | 31% | – |
-| Frankford & Columbia, Palmer Park | 30% | – |
-| 21st & Winter, Franklin Institute | 27% | – |
-| Kelly Drive Grandstand | 26% | – |
-| 51st & Regent, Kingsessing Library | 22% | – |
-| Lehigh & B, Temple Episcopal Hospital | 20% | – |
+| 7th & Passyunk | 30% | – |
+| Broad & Chestnut | 24% | – |
+| M.L.K. Drive, Strawberry Mansion Bridge | 22% | – |
+| Queen Lane Station | 22% | – |
+| 17th & Green | 22% | – |
+| 17th & Girard | 21% | – |
+| Broad & Christian East | 18% | – |
+| Kelly Drive Grandstand | 18% | – |
 
-Full forecast: [`forecasts/2027-01-01.csv`](forecasts/2027-01-01.csv)
+Full forecast: [`forecasts/2027-01-02.csv`](forecasts/2027-01-02.csv)
 
 ### Live track record (41 days scored so far)
 
